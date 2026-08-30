@@ -12,3 +12,6 @@ node_modules/
 dist/
 build/
 *.log
+
+# 별도 저장소로 분리됨 (github.com/burny95/adsense)
+adsense/
